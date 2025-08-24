@@ -1,0 +1,50 @@
+<!-- page2.html (두 번째 홈페이지) -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>송도맥주축제 - 예약발권</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: white;
+        }
+        .header {
+            width: 100%;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid black;
+            margin-bottom: 50px;
+        }
+        .prompt {
+            font-family: 'Gothic A1', sans-serif; /* 고딕체 폰트 (웹 폰트 필요 시 추가) */
+            font-size: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .input-field {
+            width: 300px;
+            height: 50px;
+            font-size: 24px;
+            text-align: center;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">송도맥주축제</div>
+    <div class="prompt">예약자님의 전화번호 끝 4자리를 입력해주세요.</div>
+    <input type="text" class="input-field" pattern="\d{4}" maxlength="4" inputmode="numeric" placeholder="1234">
+</body>
+</html>

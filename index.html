@@ -1,0 +1,63 @@
+<!-- index.html (첫 번째 홈페이지) -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>송도맥주축제</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: white;
+        }
+        .header {
+            width: 100%;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid black;
+            margin-bottom: 50px;
+        }
+        .button-container {
+            display: flex;
+            gap: 20px;
+        }
+        .button {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 18px;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .orange {
+            background-color: #FFDAB9; /* 파스텔 주황색 */
+            color: black; /* 텍스트 가독성을 위해 검정으로 */
+        }
+        .blue {
+            background-color: #ADD8E6; /* 파스텔 파랑색 */
+            color: black; /* 텍스트 가독성을 위해 검정으로 */
+        }
+    </style>
+</head>
+<body>
+    <div class="header">송도맥주축제</div>
+    <div class="button-container">
+        <a href="page3.html" class="button orange">현장구매</a>
+        <a href="page2.html" class="button blue">예약발권</a>
+    </div>
+</body>
+</html>
